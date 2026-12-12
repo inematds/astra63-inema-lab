@@ -1,0 +1,1 @@
+Classifique a causa principal imediata de cada ocorrência abaixo em uma das classes apelo (interesse visual ou chamada), tecnico (montagem), espera (avatar pendente), fatos, revisao (revisor independente), publicacao, prazo (teto do vigia), sem_recibo (vazio). Devolva somente objeto JSON de id para classe sem markdown. Não leia arquivos, não use ferramentas.
