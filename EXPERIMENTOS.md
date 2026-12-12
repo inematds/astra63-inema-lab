@@ -5,7 +5,7 @@ Em 12/12/2026 usamos o Codex com GPT-6.3 Astra, esforço médio, em leitura. Usa
 | Teste | Referência e resultado | Limite |
 |---|---|---|
 | A · Vídeos | Em dez falhas selecionadas, o Astra identificou sete problemas de apelo, dois de montagem e um de revisão independente. Acertou 10/10 com texto e repetiu com a imagem do teste D presente. | Identificou a frente de correção. Não medimos recuperação. Há sobreposição com B. |
-| B · Vigia | Regra inicial 21/22. Astra 22/22 em três ordens. Regra ajustada 22/22 depois de ver a resposta. | Uma ocorrência ambígua de espera por avatar explica toda a diferença. Não somar as rodadas. |
+| B · Vigia | Regra inicial 21/22. Astra 22/22 em três ordens. Regra ajustada 22/22 depois de ver a resposta. | Uma ocorrência ambígua de espera por avatar explica toda a diferença. Não somar as rodadas. O pedido à IA explicava a classe como "espera (avatar pendente)", uma dica ligada ao caso 16 que a regra inicial não tinha. |
 | C · EXB simulado | Acertou as seis rotas descritas no pedido. Somar CSV e contar linhas são locais, resumo usa execução normal, render e avatar em andamento aguardam, capa reprovada vai à revisão. | As regras foram fornecidas. Não medimos roteamento real, custo ou latência. |
 | D · Revisão visual | O texto de teste dizia 21. Sem imagem, o modelo indicou falta de evidência. Com a captura da fila, respondeu 20, consistente com dez minutos de seis entradas e quatro saídas. | Uma imagem estática com o valor escrito. Não mede contagem visual independente, áudio, movimento ou sincronização. |
 

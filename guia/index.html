@@ -1,6 +1,16 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GPT-6.3 Astra · O que a IA percebeu? | INEMA</title><meta name="description" content="Em 22 registros selecionados, uma palavra ausente mudou a decisão. Veja onde um ajuste simples alcançou a IA."><meta property="og:image" content="https://inematds.github.io/astra63-inema-lab/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/astra63-inema-lab/guia/"><link rel="alternate" hreflang="en" href="https://inematds.github.io/astra63-inema-lab/guia/en/"><link rel="alternate" hreflang="es" href="https://inematds.github.io/astra63-inema-lab/guia/es/">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astra INEMA Lab — IA ou regra simples? O teste das 22 falhas</title>
+<meta name="description" content="Seu robô avisou que falhou: era erro ou só espera? Veja o teste do INEMA com 22 avisos, uma regra simples e o GPT-6.3 Astra, e copie o pedido para testar os seus.">
+<meta property="og:title" content="Erro ou espera? Teste antes de pôr IA">
+<meta property="og:description" content="Uma regra simples acertou 21 de 22. A IA, 22. Veja o caso que dividiu os dois. Grátis no inema.club.">
+<meta property="og:image" content="https://inematds.github.io/astra63-inema-lab/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/astra63-inema-lab/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/astra63-inema-lab/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/astra63-inema-lab/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -261,45 +271,404 @@
     .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
   }
 
-#verificar{scroll-margin-top:85px}
-#verificar .verificador-campo{display:flex;flex-wrap:wrap;align-items:stretch;gap:12px;margin:8px 0 12px}
-#verificar label{font-weight:600}
-#verificar input{flex:1 1 240px;min-width:0;width:100%;box-sizing:border-box;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--txt);font:inherit}
-#verificar input:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
-#verificar .btn{cursor:pointer}
-#resultado-verificador{margin-top:16px;overflow-wrap:anywhere}
-#resultado-verificador:empty,#resultado-verificador strong:empty,#resultado-verificador p:empty{display:none}
-#resultado-verificador p{white-space:pre-wrap;margin:6px 0 0}
 
-body{overflow-wrap:anywhere} .boxgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(254px,100%),1fr));gap:18px;margin:20px 0}.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0} .tile p,.tile h3{margin:10px 0}.full{width:100%;display:block;border-radius:16px;margin:20px 0}.exp{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:24px;margin:25px 0}.exp svg{width:100%;background:#16161e;border-radius:18px}.chart{font:800 24px Sora,system-ui;fill:white}.tab{width:100%;table-layout:fixed;border-collapse:collapse;margin:26px 0}.tab :is(th,td){padding:12px 6px;border-bottom:1px solid var(--line);text-align:left;white-space:normal}.topo button{color:var(--txt);font:inherit;background:none;border:0;cursor:pointer}.topo .wrap{flex-wrap:wrap}.hero .marcao .nm{font-size:clamp(24px,3vw,42px)}.serie{display:flex;gap:16px;flex-wrap:wrap}#pedidoTxt{white-space:pre-wrap;max-width:100%}@media(max-width:760px){.exp{grid-template-columns:1fr}.topo .wrap{gap:8px}.topo button{font-size:13px}.tab{font-size:14px}.hero .manchete .l{white-space:normal}} </style></head><body>
-<div class="topo"><div class="wrap"><span class="marca"><a class="logo" href="#top">Astra / 04</a> | <a class="inema" href="https://inema.club">INEMA.CLUB</a> - <a class="pro" href="https://inema.pro">PRO</a></span><nav class="menu"><a href="#passos">Como funciona</a><a href="#comecar">Na prática</a></nav><span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span><button id="tema">Tema claro</button></div></div>
-<header class="hero" id="top"><div class="wrap"><div class="h-top"><h1><span class="marcao"><span class="nm">GPT-6.3 Astra</span> <span class="esp">Experimento INEMA</span></span>
-<span class="manchete"><span class="l">Você precisa de IA</span> <span class="l">para classificar uma falha?</span> <span class="l"><em>Uma palavra decidiu o teste.</em></span></span></h1><p class="lead">Em 22 registros selecionados, uma palavra ausente mudou a decisão. Veja onde um ajuste simples alcançou a IA.</p></div>
-<figure class="f2"><img src="assets/banner.jpg" alt="GPT-6.3 Astra · Experimento INEMA" width="1400" height="788"></figure>
-<div class="h-bot"><div class="cta"><a class="btn" href="../kit/">Abrir o kit em português ↗</a><a class="btn ghost" href="#comecar">Copiar o pedido e começar</a></div><ul class="fatos" id="pontos"><li>✓ Ferramenta em português</li><li>✓ Sem cadastro</li><li>✓ Exemplo verificável</li></ul></div>
-<figure class="f1"><img src="assets/hero.jpg" alt="O que a IA percebeu?"></figure></div></header><main><section id="resumo"><div class="wrap"><div class="kicker">Em uma frase</div><h2>O que a IA percebeu?</h2><p>Uma regra local acertou 21 de 22 casos. O GPT-6.3 Astra acertou os 22 em três ordens. Ao ajustar a regra depois do erro, ela empatou nessa amostra.</p></div></section>
+  /* cenas dos 3 jeitos */
+  .aviso-t{font:500 1rem/1.5 "JetBrains Mono",monospace;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+  .pal{display:flex;flex-wrap:wrap;gap:6px}
+  .pal span{font:700 .9rem "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;padding:.35em .6em;background:var(--card);transition:opacity .25s,border-color .25s}
+  .pal span.cur{border-color:var(--amb);outline:2px solid var(--amb)}
+  .pal:not(.novos) span.on:not(.cur){opacity:.75;text-decoration:line-through;border-style:dashed}
+  .pal.novos span{border-style:dashed;min-width:36px;text-align:center;opacity:.35}.pal.novos span.on{opacity:1;border-color:var(--amb);outline:0}
+  .veredito.on{opacity:1}
+  .fila{display:grid;grid-template-columns:repeat(22,minmax(0,1fr));gap:3px}
+  .fila i{aspect-ratio:1/1.5;border-radius:3px;background:var(--line);transition:background .2s}
+  .fila i.on{background:var(--ok)}.fila i.c16{outline:2px solid var(--amb);outline-offset:1px}
+  .leg{margin-top:10px;font-size:.88rem}
+  .regra-n{font:700 1rem "JetBrains Mono",monospace;border:1px dashed var(--amb);border-radius:8px;padding:10px 12px;opacity:.2;transform:translateX(-10px);transition:all .4s}
+  .regra-n.on{opacity:1;transform:none}
+  .placar{display:flex;align-items:baseline;gap:12px;font:800 2.3rem/1 Sora,sans-serif}
+  .placar span{transition:opacity .3s}.placar [data-at="3"]{opacity:.12}.placar [data-at="3"].on{opacity:1}
+  .placar .depois{color:var(--ok)}.placar .de{font-size:1rem;color:var(--mut)}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}.q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}
+  .tresv span{color:var(--mut)}
+  .numero b{font-size:1.65rem}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🔎 Astra INEMA Lab</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções">
+    <a href="#jeitos">3 jeitos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a>
+  </nav>
+  <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="nm">Astra INEMA Lab</span> <span class="esp">IA ou regra simples? O teste das 22 falhas</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">Seu robô avisou: falhou.</span> <span class="l">Era erro ou só espera?</span> <span class="l"><em>Teste antes de pôr IA.</em></span></span>
+    </h1>
+    <p class="lead">Quem confunde espera com erro refaz um trabalho que já estava a caminho. Demos 22 avisos de falha do INEMA para uma regra simples (uma lista de palavras) e para o GPT-6.3 Astra, a IA da OpenAI. Aqui você vê onde cada um acertou e copia o teste para fazer com os seus avisos.</p>
+  </div>
+  <figure class="f2"><img src="assets/banner.jpg" alt="Erro ou espera? IA ou regra simples: o teste das 22 falhas" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copiar o pedido e começar</a>
+      <a class="btn ghost" href="../kit/">Testar o caso no navegador</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Material grátis, sem cadastro e sem programar.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Para ver o caso, basta o navegador. Para testar os seus avisos, use a sua assinatura do Claude Code ou do Codex.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Medido em 12/12/2026: regra simples, 21 de 22; IA, 22 de 22, com uma dica a mais.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="assets/hero.jpg" alt="Painel com uma luz de alerta vermelha acesa ao lado de uma ampulheta" width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">Em uma frase</p>
+  <p class="frase"><strong>Você quer saber se precisa mesmo de uma IA para entender os avisos de falha do seu sistema.</strong> Este material gratuito mostra um teste real do INEMA, feito com avisos dos nossos robôs de vídeo, e traz três coisas:</p>
+  <ul class="tres-j">
+    <li><b>o caso que dividiu os dois</b>: você tenta classificar e depois vê a explicação;</li>
+    <li><b>a planilha com as 22 decisões</b>: dá para recontar cada acerto;</li>
+    <li><b>o pedido pronto</b>: a sua IA repete o teste com os seus avisos.</li>
+  </ul>
+  <p class="mut">É um estudo pequeno, com uma amostra só. Ele ensina a testar; não prova que a IA é melhor.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+  <p class="kicker">Para quem</p>
+  <h2>É para você se…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="assets/quem-bot.jpg" alt="Mulher aliviada lê um aviso no celular" loading="lazy" width="760" height="507">
+      <h3>Você tem um robô que avisa quando algo falha</h3>
+      <p>O aviso chega curto e cortado. Você precisa decidir se manda refazer ou se espera mais um pouco.</p>
+      <p class="usa">Usa: <b>o caso que dividiu os dois</b></p></article>
+    <article class="pub"><img class="quem-img" src="assets/quem-revisa.jpg" alt="Homem compara duas folhas lado a lado" loading="lazy" width="760" height="507">
+      <h3>Você confere o trabalho de uma IA</h3>
+      <p>Alguém diz que a IA acertou tudo. Você quer ver decisão por decisão, com a resposta certa ao lado.</p>
+      <p class="usa">Usa: <b>a planilha com as 22 decisões</b></p></article>
+    <article class="pub"><img class="quem-img" src="assets/quem-decide.jpg" alt="Dona de pequena empresa diante de uma calculadora e um tablet" loading="lazy" width="760" height="507">
+      <h3>Você decide se vale pagar por IA</h3>
+      <p>Antes de trocar o que já funciona, você quer uma comparação justa com o jeito simples.</p>
+      <p class="usa">Usa: <b>o pedido pronto</b></p></article>
+  </div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+  <figure class="largo topo-sec"><img src="assets/banner-grade.jpg" alt="22 avisos reais, resposta certa antes, regra simples, leitura da IA, o caso que dividiu, teste o seu" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">Como funciona</p>
+  <h2>Como o teste foi feito, em 4 passos</h2>
+  <p class="sub">A ordem importa: a resposta certa é escrita antes de qualquer um responder.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Separar os avisos</h3></header>
+      <div class="quem"><span class="tag">Você</span><p>Reúne avisos que já aconteceram e esconde nomes e códigos. No nosso teste foram 22, de oito tipos, entre 5 e 11 de dezembro de 2026.</p></div>
+      <p class="porque"><span>Por quê</span>Aviso inventado costuma ser fácil demais.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Escrever a resposta certa</h3></header>
+      <div class="quem"><span class="tag">Você</span><p>Lê o registro completo e anota a causa de cada falha. Essa lista é o gabarito, como o de uma prova.</p></div>
+      <p class="porque"><span>Por quê</span>Se a resposta certa vem depois, é fácil concordar com a máquina sem perceber.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Deixar cada um responder</h3></header>
+      <div class="quem"><span class="tag prog">O programa</span><p>A regra simples procura palavras conhecidas no aviso.</p></div>
+      <div class="quem"><span class="tag ia">A IA</span><p>Lê o mesmo aviso e escolhe uma causa da lista. Os dois viram só o começo do texto, até 122 letras. Mas a IA recebeu também uma explicação curta de cada causa, e a de espera dizia "avatar pendente".</p></div>
+      <p class="porque"><span>Por quê</span>Todos precisam ler o mesmo aviso. No seu teste, dê também as mesmas explicações aos dois: no nosso, a IA teve essa vantagem.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">4</span><h3>Contar e olhar onde discordaram</h3></header>
+      <div class="quem"><span class="tag prog">O programa</span><p>Conta os acertos de cada um e aponta os casos diferentes.</p></div>
+      <div class="quem"><span class="tag">Você</span><p>Lê esses casos. É ali que está a decisão, não na nota final.</p></div>
+      <p class="porque"><span>Por quê</span>No nosso teste, um único aviso explicou toda a diferença.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+  <p class="kicker">Os 3 jeitos</p>
+  <h2>O mesmo aviso, lido de três jeitos</h2>
+  <p class="sub">O aviso que dividiu os dois é o caso 16: "Falhou o download do avatar. O vídeo […] segue…". O avatar é o apresentador digital do vídeo. O texto chegou cortado.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="8">
+        <div class="ctl"><span>Caso 16</span><button type="button" data-btn>Pausar</button></div>
+        <p class="lbl">O aviso</p>
+        <p class="aviso-t">Falhou o download do avatar. O vídeo […] segue…</p>
+        <p class="lbl">A regra procura estas palavras</p>
+        <div class="pal"><span data-at="1">teto</span><span data-at="2">qa</span><span data-at="3">pending</span><span data-at="4">publicar</span><span data-at="5">fatos</span><span data-at="6">revisor</span></div>
+        <p class="veredito s" data-at="7">Nenhuma apareceu. Resposta: erro técnico. ✗ O certo era espera.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Jeito 1</p>
+        <h3>A regra simples</h3>
+        <p class="bom">Para avisos que sempre usam as mesmas palavras.</p>
+        <p>É uma lista de palavras e o que cada uma quer dizer. "Pending", por exemplo, é "pendente" em inglês e significa espera. Essa palavra estava no registro completo, mas o aviso foi cortado antes dela. Sem achar nada, a regra respondeu "erro técnico".</p>
+        <p class="analogia"><b>Como no dia a dia:</b> o porteiro com uma lista de nomes. Resolve rápido, até chegar alguém que não está na lista.</p>
+        <ul class="chips"><li>21 de 22</li><li>não usa IA</li><li>erra quando a palavra falta</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="26" data-rapida>
+        <div class="ctl"><span>Os 22 avisos, em três ordens (ilustração)</span><button type="button" data-btn>Pausar</button></div>
+        <p class="lbl">1ª ordem</p><div class="fila" data-fila="16"></div>
+        <p class="lbl">2ª ordem</p><div class="fila" data-fila="5"></div>
+        <p class="lbl">3ª ordem</p><div class="fila" data-fila="11"></div>
+        <p class="mut leg">O quadrado de borda amarela é o caso 16.</p>
+        <p class="veredito k" data-at="23">✓ 22 de 22 nas três vezes. No caso 16, respondeu espera.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Jeito 2</p>
+        <h3>O GPT-6.3 Astra</h3>
+        <p class="bom">Para avisos cortados ou escritos cada vez de um jeito.</p>
+        <p>A IA não precisou da palavra "pending". Ela respondeu espera para o avatar que ainda não tinha chegado. Só que o pedido já explicava a causa espera como "avatar pendente", uma dica que a regra simples não tinha. Repetimos três vezes, mudando a ordem dos avisos, e ela acertou todos em cada uma.</p>
+        <p class="analogia"><b>Como no dia a dia:</b> a colega experiente que entende o bilhete rasgado pelo resto da frase. Quase sempre ajuda, mas é um palpite: o trecho era mesmo ambíguo.</p>
+        <ul class="chips"><li>22 de 22</li><li>três ordens, mesmos avisos</li><li>recebeu uma dica a mais</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="scan" data-cena="8">
+        <div class="ctl"><span>A regra ganha uma linha</span><button type="button" data-btn>Pausar</button></div>
+        <p class="lbl">Linha nova</p>
+        <p class="regra-n" data-at="1">"download do avatar" → espera</p>
+        <p class="lbl">Na mesma amostra</p>
+        <div class="placar"><span class="antes" data-at="0">21</span><span data-at="3">→</span><span class="depois" data-at="3">22</span><span class="de">de 22</span></div>
+        <p class="lbl">Em avisos novos</p>
+        <div class="pal novos"><span data-at="5">?</span><span data-at="5">?</span><span data-at="5">?</span><span data-at="5">?</span><span data-at="5">?</span><span data-at="5">?</span></div>
+        <p class="veredito a" data-at="6">Empatou com a IA aqui. Em avisos novos, ainda não foi testada.</p>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Jeito 3</p>
+        <h3>A regra ajustada</h3>
+        <p class="bom">Para tentar antes de trocar tudo por IA.</p>
+        <p>Depois de ver o erro, acrescentamos uma linha à regra. Ela passou a acertar os 22 e empatou com a IA. Só que esse ajuste foi feito já sabendo a resposta, então ainda falta a prova de verdade, com avisos que ela nunca viu.</p>
+        <p class="analogia"><b>Como no dia a dia:</b> refazer a prova depois de ler a correção. A nota sobe, mas só a próxima prova mostra se você aprendeu.</p>
+        <ul class="chips"><li>22 de 22 na mesma amostra</li><li>uma linha a mais</li><li>falta testar em avisos novos</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th></th><th>Regra simples</th><th>GPT-6.3 Astra</th><th>Regra ajustada</th></tr></thead>
+    <tbody>
+      <tr><th>Acertos</th><td>21 de 22</td><td>22 de 22, em três ordens</td><td>22 de 22</td></tr>
+      <tr><th>Caso 16</th><td>erro técnico ✗</td><td>espera ✓</td><td>espera ✓</td></tr>
+      <tr><th>Como decide</th><td>procura palavras</td><td>lê o sentido</td><td>procura palavras, com uma a mais</td></tr>
+      <tr><th>Cuidado</th><td>a palavra pode faltar</td><td>a lista que ela recebeu já ligava avatar a espera</td><td>foi ajustada depois de ver a resposta</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Questões importantes</p>
+  <h2>Duas perguntas antes de trocar o que funciona</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>Então vale trocar a regra pela IA?</h3>
+  <p class="sub">Com este teste, ainda não. Nós também não trocamos: nenhum sistema do INEMA mudou por causa dele.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="assets/questao-trocar.jpg" alt="Chave simples e braço robótico diante do mesmo parafuso" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>O que pesa na decisão</h3>
+      <ul class="lista sim">
+        <li><div><strong>A diferença foi de um aviso.</strong><span>E uma linha nova na regra já a desfez.</span></div></li>
+        <li><div><strong>A IA teve uma dica a mais.</strong><span>A lista dela dizia "espera (avatar pendente)", e o aviso que decidiu o teste era sobre avatar.</span></div></li>
+        <li><div><strong>Custo e tempo não foram medidos.</strong><span>Não dá para dizer que a IA economiza.</span></div></li>
+        <li><div><strong>O tipo de erro conta.</strong><span>Confundir espera com erro pode mandar refazer o que já estava a caminho.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Como no dia a dia:</b> ninguém compra uma furadeira por causa de um prego torto. Primeiro veja quantos pregos entortam por mês.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>Acertar três vezes não prova que ela acerta sempre?</h3>
+  <p class="sub">Não. Foram os mesmos 22 avisos, embaralhados. Isso mostra que a ordem não atrapalhou, e só.</p>
+  <div class="duas">
+    <figure class="q-img"><img src="assets/questao-repetir.jpg" alt="As mesmas fichas em três ordens diferentes" loading="lazy" width="1000" height="667"></figure>
+    <div class="bloco">
+      <h3>O que faria a prova valer mais</h3>
+      <ul class="lista sim">
+        <li><div><strong>Avisos novos.</strong><span>De outra semana, sem repetir exemplos, com a regra já congelada.</span></div></li>
+        <li><div><strong>Outra pessoa no gabarito.</strong><span>Alguém que anote as causas sem ver as respostas das máquinas.</span></div></li>
+        <li><div><strong>Contar o estrago.</strong><span>Trabalho refeito à toa, falha grave que passou e minutos de conferência.</span></div></li>
+      </ul>
+    </div>
+  </div>
+  <p class="analogia"><b>Como no dia a dia:</b> fazer a mesma prova três vezes, com as questões fora de ordem, não vira três provas.</p>
+  </div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Antes de instalar</p>
+  <h2>O que você precisa ter, e o que o kit não promete</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Você precisa de</h3>
+      <ul class="lista sim">
+        <li><div><strong>Para ver o caso: um navegador.</strong><span>Funciona no celular, sem conta e sem chave de serviço pago.</span></div></li>
+        <li><div><strong>Para testar os seus avisos: o Claude Code ou o Codex.</strong><span>São IAs que leem arquivos no seu computador. Elas usam a assinatura que você já tiver.</span></div></li>
+        <li><div><strong>Uns 20 avisos seus, já resolvidos.</strong><span>Você precisa saber a causa certa de cada um. Esconda nomes, telefones e códigos antes.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>O kit não promete</h3>
+      <ul class="lista">
+        <li><div><strong>Ler os seus avisos sozinho.</strong><span>O kit mostra o nosso caso. Com os seus, quem trabalha é a sua IA, pelo pedido.</span></div></li>
+        <li><div><strong>Rodar o Astra na página.</strong><span>As respostas da IA já estão gravadas na planilha.</span></div></li>
+        <li><div><strong>O mesmo resultado para você.</strong><span>Outros avisos, outra nota. Por isso o teste existe.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">Na prática</p>
+  <h2>Faça o teste com os seus avisos</h2>
+  <ol class="tres">
+    <li><p><a href="../kit/">Abra o caso 16</a>, escolha uma resposta e veja a explicação. Leva um minuto.</p></li>
+    <li><p>Abra o <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> ou o <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> numa pasta sua e cole o pedido abaixo. Nunca usou? Instale um deles pelo site, entre com a sua conta, crie uma pasta vazia e escolha essa pasta ao abrir o aplicativo.</p></li>
+    <li><p>Escreva a causa certa de cada aviso <strong>antes</strong> de ver as respostas. Depois leia os casos em que a regra e a IA discordaram. Pode ser no bloco de notas, um aviso por linha, como "Falhou o envio da nota: internet caiu". Salve fora da pasta que a IA está usando, para ela não ler antes da hora.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>O texto é para a IA. Você só precisa copiar.</p>
+      <button class="btn" id="copiar" type="button"><span id="copiarTxt">Copiar o pedido</span></button>
+    </div>
+<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/astra63-inema-lab (o README, o EXPERIMENTOS.md, o kit/resultados.csv e o kit/regra.py). Primeiro, reconte os acertos de cada coluna contra o gabarito, mostre em quais casos houve erro e me explique em linguagem simples. Não trate as três ordens como 66 avisos diferentes.
+
+Depois, me ajude a repetir o teste com os meus avisos de falha, sem mudar nenhum sistema meu:
+1. Peça uns 20 avisos que já aconteceram e me lembre de esconder nomes, telefones e códigos.
+2. Peça que eu escreva a causa certa de cada um num arquivo só meu, sem mostrar para você ainda.
+3. Monte uma regra simples, por palavras, com as mesmas explicações de causa que você vai usar. Depois classifique você mesmo os mesmos avisos e mostre as duas listas prontas.
+4. Só então peça o meu arquivo. Faça uma tabela com os acertos de cada um e os casos em que discordaram.
+5. Diga o que este teste não prova e o que testar num lote novo antes de qualquer troca.
+Espere o meu sim antes de criar arquivos.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut"><a href="../kit/">Abra o caso no navegador</a>. Dá para mudar a planilha e ver a conta refeita na hora.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador. A página, a planilha e a regra estão no repositório <a href="https://github.com/inematds/astra63-inema-lab" target="_blank" rel="noopener">github.com/inematds/astra63-inema-lab</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/astra63-inema-lab/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/astra63-inema-lab/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+  </div>
+</div></div></section>
+
 <!-- VIDEO: explicavideo astra63-inema-lab -->
-<section id="quem"><div class="wrap"><div class="kicker">Para quem</div><div class="boxgrid"><article class="tile"><h3>Quem opera um bot</h3><p>Distinga uma espera de um erro.</p></article><article class="tile"><h3>Quem revisa entregas</h3><p>Confira qual registro separou os métodos.</p></article><article class="tile"><h3>Quem avalia IA</h3><p>Veja por que repetir a amostra não é uma nova validação.</p></article></div></div></section>
-<section id="passos"><div class="wrap"><div class="kicker">Como funciona</div><img class="full" src="assets/banner-grade.jpg" alt="Experimento INEMA" loading="lazy"><div class="boxgrid"><article class="tile"><h3>01 · Faça uma previsão</h3><p>Selecionamos 22 ocorrências de oito tipos, de 5 a 11 de dezembro de 2026. O modelo recebeu trechos de até 122 caracteres antes da anonimização e as classes possíveis.</p></article><article class="tile"><h3>02 · Veja o resultado no kit</h3><p>Escolha uma resposta e revele a explicação. Abra o CSV e compare o caso 16 nas cinco colunas de previsão.</p></article><article class="tile"><h3>03 · Confira o limite</h3><p>Ainda não. A regra revisada também acertou os 22 depois de conhecer o erro. Repetir as mesmas linhas em outra ordem não cria casos independentes. Precisamos de dados novos.</p></article></div></div></section>
-<section id="cenarios"><div class="wrap"><div class="kicker">Dois cenários</div><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="21 de 22"><text class="chart" x="30" y="60" style="font-size:18px">21 de 22</text><rect x="32" y="108" width="330" height="14" rx="7" fill="#42424c"/><rect class="bar" data-max="315.0" x="32" y="108" width="0" height="14" rx="7" fill="#facc15"/></svg><div><h3>Esconda o gabarito</h3><p>Selecionamos 22 ocorrências de oito tipos, de 5 a 11 de dezembro de 2026. O modelo recebeu trechos de até 122 caracteres antes da anonimização e as classes possíveis.</p></div></article><article class="exp"><svg viewBox="0 0 400 160" role="img" aria-label="22 de 22"><text class="chart" x="30" y="60" style="font-size:18px">22/22</text><rect class="dot" x="32" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="47" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="62" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="77" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="92" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="107" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="122" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="137" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="152" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="167" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="182" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="197" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="212" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="227" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="242" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="257" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="272" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="287" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="302" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="317" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="332" y="102" width="11" height="23" rx="3" fill="#51c9c2"/><rect class="dot" x="347" y="102" width="11" height="23" rx="3" fill="#51c9c2"/></svg><div><h3>Abra o caso 16</h3><p>A mensagem foi cortada antes da palavra pending. O modelo inferiu espera pelo contexto do avatar. A regra inicial tratou o caso como erro técnico.</p></div></article><button class="btn ghost" id="pause">Pausar</button><table class="tab"><thead><tr><th>Cenário</th><th>Resultado</th><th>Leitura</th></tr></thead><tbody><tr><td>Regra inicial</td><td>21 de 22</td><td>Um erro</td></tr><tr><td>Astra · médio</td><td>22 de 22</td><td>Três ordens</td></tr></tbody></table></div></section>
-<section id="importantes"><div class="wrap"><div class="kicker">Questões importantes</div><h2>Isso justifica mudar o sistema?</h2><p>Ainda não. A regra revisada também acertou os 22 depois de conhecer o erro. Repetir as mesmas linhas em outra ordem não cria casos independentes. Precisamos de dados novos.</p><p>O teste foi feito pelo Codex com esforço médio e sem ferramentas na tarefa. Não medimos economia de assinatura, recuperação de vídeos ou aumento de produtividade. Nenhum sistema de produção foi modificado.</p></div></section>
-<section id="precisa"><div class="wrap"><div class="kicker">Antes de instalar</div><div class="boxgrid"><article class="tile"><h3>Você precisa de</h3><p>Um navegador atualizado. O exemplo funciona localmente e não pede chave de API.</p></article><article class="tile"><h3>O kit não promete</h3><p>Os resultados dependem da tarefa e das entradas. A demonstração não executa o modelo ao vivo.</p></article></div></div></section>
-<section id="comecar"><div class="wrap"><div class="kicker">Na prática</div><p>Escolha uma resposta e revele a explicação. Abra o CSV e compare o caso 16 nas cinco colunas de previsão.</p><p><a href="../kit/resultados.csv" download>resultados.csv ↓</a> · Abra o arquivo CSV, uma tabela de texto com colunas separadas por vírgulas. Anexe o arquivo ao pedido no seu assistente.</p><pre id="pedidoTxt">Anexe kit/resultados.csv. Conte os acertos de cada coluna em relação ao gabarito. Mostre os IDs divergentes e separe o ajuste posterior. Não trate as três ordens como 66 registros independentes.</pre><button class="btn" id="copiar">Copiar</button><div class="boxgrid"><article class="tile"><h3>Quer só entender?</h3><p><a href="../kit/">Abrir o kit em português</a></p></article><article class="tile"><h3>Onde baixar?</h3><p><a href="https://github.com/inematds/astra63-inema-lab">Código e arquivos ↗</a></p></article><article class="tile"><h3>É técnico?</h3><p><a href="../PLAYBOOK.md">Construir do zero</a></p></article></div></div></section>
-<section id="prova"><div class="wrap"><div class="kicker">Resultado · 12/12/2026</div><h2>Regra inicial · 21 de 22 · Um erro</h2><p>Astra · médio · 22 de 22 · Três ordens</p><a href="../kit/">Confira o resultado esperado ↗</a></div></section><section id="perguntas"><div class="wrap"><div class="kicker">Perguntas</div><details><summary>Como reproduzir?</summary><p>Escolha uma resposta e revele a explicação. Abra o CSV e compare o caso 16 nas cinco colunas de previsão.</p></details><details><summary>Fonte dos dados</summary><p>Uma regra local acertou 21 de 22 casos. O GPT-6.3 Astra acertou os 22 em três ordens. Ao ajustar a regra depois do erro, ela empatou nessa amostra.</p><a href="../EXPERIMENTOS.md">INEMA · Registros internos anonimizados</a> · <a href="../kit/resultados.csv">CSV</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI · GPT-6.3 Astra</a></details></div></section>
-<div class="wrap"><a href="../EXPERIMENTOS.md">INEMA Lab · A/B/C/D (PT)</a> · <a href="../kit/pilotos.csv">CSV · A/C/D</a></div><section id="serie"><div class="wrap"><div class="kicker">Série completa</div><div class="boxgrid"><article class="tile"><h3><a href="https://inematds.github.io/gpt-astra6.3-geral/guia/">00 · Comparativo ↗</a></h3><p>Quanto custa acertar?</p><details><summary>Pedido para o agente</summary><p>Compare quatro modelos na mesma tarefa. Informe a avaliação, custo, unidade, diferença de nota e uma situação em que sua recomendação mudaria.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-produtividade/guia/">01 · Auditoria ↗</a></h3><p>Qual horário vale?</p><details><summary>Pedido para o agente</summary><p>Leia os três avisos fictícios. Normalize os horários, compare os links com a página oficial e liste somente conflitos comprovados. Não envie nem altere mensagens.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-criatividade/guia/">02 · Simulação ↗</a></h3><p>Onde a fila trava?</p><details><summary>Pedido para o agente</summary><p>Crie uma fila em dez rodadas com entradas e capacidade editáveis. Mostre o total atendido e a fila. Verifique que os dois somam todas as entradas.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-persistencia/guia/">03 · Persistência ↗</a></h3><p>Quanto vale esperar?</p><details><summary>Pedido para o agente</summary><p>Compare duas execuções com o mesmo prazo e critério. Registre tempo até o primeiro resultado válido, correções, consumo disponível e erros restantes. Não altere serviços.</p></details></article><article class="tile"><h3><a href="https://inematds.github.io/astra63-inema-lab/guia/">04 · Experimento INEMA ↗</a></h3><p>O que a IA percebeu?</p><details><summary>Pedido para o agente</summary><p>Anexe kit/resultados.csv. Conte os acertos de cada coluna em relação ao gabarito. Mostre os IDs divergentes e separe o ajuste posterior. Não trate as três ordens como 66 registros independentes.</p></details></article></div></div></section></main><footer><div class="wrap"><a href="#top">Voltar ao início</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a> · INEMA.CLUB / 2026</div></footer>
+
+<section id="prova"><div class="wrap">
+  <p class="kicker">Medido</p>
+  <h2>O que saiu do teste de 12/12/2026</h2>
+  <div class="numeros">
+    <div class="numero"><b>21 de 22</b><span>acertos da regra simples. O único erro foi o caso 16.</span></div>
+    <div class="numero"><b>22 de 22</b><span>acertos do GPT-6.3 Astra, em três ordens dos mesmos avisos. Ele recebeu uma explicação de cada causa; a regra, não.</span></div>
+    <div class="numero"><b>1 linha</b><span>a mais na regra bastou para ela empatar nessa amostra.</span></div>
+    <div class="numero"><b>0 mudanças</b><span>nos sistemas do INEMA. O teste só leu registros.</span></div>
+  </div>
+  <p class="sub" style="font-size:.93rem">Fontes: <a href="https://github.com/inematds/astra63-inema-lab/blob/main/kit/resultados.csv" target="_blank" rel="noopener">planilha com as 22 decisões</a> e <a href="https://github.com/inematds/astra63-inema-lab/blob/main/EXPERIMENTOS.md" target="_blank" rel="noopener">os outros três testes do mesmo dia</a>. Os avisos originais são internos e não foram publicados. Sobre o modelo: <a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">anúncio da OpenAI</a>.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Perguntas</p>
+  <h2>Perguntas antes de começar</h2>
+  <div class="faq">
+    <details><summary>Preciso programar?</summary><p>Não. O caso abre no navegador, e o pedido pronto deixa a parte técnica com a sua IA.</p></details>
+    <details><summary>Custa alguma coisa?</summary><p>O material é grátis. Se você usar o Claude Code ou o Codex, o trabalho sai da assinatura que você já paga.</p></details>
+    <details><summary>Serve para outra IA, sem ser o Astra?</summary><p>O método serve: resposta certa antes, mesmos avisos para todos e contagem no fim. Os números desta página valem só para o GPT-6.3 Astra.</p></details>
+    <details><summary>E se eu não tiver robô nenhum?</summary><p>Funciona com qualquer mensagem que você separa por tipo, como pedidos de clientes ou e-mails de suporte. Você só precisa saber a resposta certa de cada uma. Não testamos esses casos aqui.</p></details>
+    <details><summary>Posso mostrar os meus avisos para a IA?</summary><p>Esconda antes nomes, telefones, códigos e senhas. Foi o que fizemos: os textos internos não estão no material.</p></details>
+    <details><summary>Por que o aviso chegou cortado?</summary><p>Porque o teste usou só o começo de cada registro, até 122 letras. No caso 16, a palavra que resolvia a dúvida vinha depois do corte.</p></details>
+  </div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+  <h2>Quantas vezes você já refez algo que só estava demorando?</h2>
+  <p>O teste completo é grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
+  <p class="tresv"><span>Da mesma série:</span> <a href="https://inematds.github.io/gpt-astra6.3-geral/guia/">Comparativo</a><a href="https://inematds.github.io/astra63-produtividade/guia/">Auditoria</a><a href="https://inematds.github.io/astra63-criatividade/guia/">Simulação</a><a href="https://inematds.github.io/astra63-persistencia/guia/">Persistência</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>Astra INEMA Lab · estudo do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/astra63-inema-lab" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+
 <script>
-const T=document.getElementById('tema'),P=document.getElementById('pause'),C=document.getElementById('copiar')
-function theme(v){document.body.classList.toggle('light',v);T.textContent=v?'Tema escuro':'Tema claro';try{localStorage.setItem('astra-theme',v?'light':'dark')}catch{}}
-try{theme(localStorage.getItem('astra-theme')==='light')}catch{}
-T.onclick=()=>theme(!document.body.classList.contains('light'))
-C.onclick=async()=>{let t=document.getElementById('pedidoTxt');try{await navigator.clipboard.writeText(t.textContent);C.textContent='Copiado'}catch{getSelection().selectAllChildren(t);C.textContent='Selecione o texto e copie'}}
-let start=performance.now(),active=!matchMedia('(prefers-reduced-motion: reduce)').matches
-function draw(now){const x=active?Math.min(1,(now-start)%5000/2700):1
-document.querySelectorAll('.bar').forEach(n=>n.setAttribute('width',x*n.dataset.max))
-document.querySelectorAll('.hand').forEach(n=>n.setAttribute('transform','rotate('+x*n.dataset.max+' 336 66)'))
-document.querySelectorAll('.moving').forEach(n=>n.setAttribute('cx',35+x*295))
-document.querySelectorAll('svg').forEach(s=>{let ds=s.querySelectorAll('.dot');ds.forEach((n,j)=>n.style.opacity=j<ds.length*x?1:.1)})
-if(active)requestAnimationFrame(draw)}
-P.onclick=()=>{active=!active;P.textContent=active?'Pausar':'Repetir';if(active){start=performance.now();requestAnimationFrame(draw)}}
-if(!active)P.textContent='Repetir';draw(start)
-</script></body></html>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema escuro", "copiado": "Copiado", "avisoCopiado": "Pedido copiado.", "selecione": "Selecione o texto e copie", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='astra63-inema-lab-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  document.querySelectorAll('[data-fila]').forEach(function(f){var p=+f.getAttribute('data-fila');for(var i=0;i<22;i++){var q=document.createElement('i');q.setAttribute('data-at',i+1);if(i===p)q.className='c16';f.appendChild(q)}});
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=el.hasAttribute('data-rapida')?170:700,btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
