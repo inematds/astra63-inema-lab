@@ -39,6 +39,13 @@ Wait for me to say yes before creating any files.
 - We ran the AI through Codex with medium reasoning effort and no tools. We did not measure cost, time, savings, or productivity.
 - We made no changes to production systems. The original alerts are internal and remain unpublished.
 
+## How much it costs
+
+The guide and the kit are free, and viewing the case in your browser costs nothing. To test your own alerts, you use Claude Code or Codex with your existing subscription; check the price on the official site. The kit doesn't use an API key or charge per use.
+
+- **🧠 AI:** It reads the repository, recounts the correct answers, builds the keyword rule, classifies your alerts and compares the answers. This uses up your plan's limit.
+- **⚙️ Software, no AI:** The case page and the scoreboard run in your browser. The simple rule and the count of correct answers run in Python on your computer. None of this uses AI.
+
 ## What’s in the kit
 
 This kit helps you use failure alerts whose causes you already know to test whether a simple rule that looks for familiar words is enough or whether AI is worth using before you change anything in your system. Here’s what you get:

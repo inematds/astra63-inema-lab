@@ -39,6 +39,13 @@ Espera a que te diga que sí antes de crear archivos.
 - Usamos la IA a través de Codex, con esfuerzo medio y sin herramientas. No medimos costos, tiempo, ahorro ni productividad.
 - No modificamos ningún sistema en producción. Los avisos originales son internos y no se publicaron.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y ver el caso en el navegador no cuesta nada. Para probar tus avisos, usas Claude Code o Codex con la suscripción que ya tengas; consulta el precio en el sitio oficial. El kit no usa clave de API ni cobra por uso.
+
+- **🧠 IA:** Lee el repositorio, vuelve a contar los aciertos, arma la regla por palabras, clasifica tus avisos y compara las respuestas. Esto gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** La página del caso y el marcador funcionan en el navegador. La regla simple y el conteo de los aciertos se ejecutan en Python en tu computadora. Nada de esto gasta IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a probar, con avisos de fallas que ya se resolvieron, si basta con una regla simple que busca palabras o si vale la pena usar una IA, antes de cambiar cualquier sistema. Para eso, recibes lo siguiente:
