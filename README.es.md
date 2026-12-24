@@ -39,6 +39,25 @@ Espera a que te diga que sí antes de crear archivos.
 - Usamos la IA a través de Codex, con esfuerzo medio y sin herramientas. No medimos costos, tiempo, ahorro ni productividad.
 - No modificamos ningún sistema en producción. Los avisos originales son internos y no se publicaron.
 
+## Qué incluye el kit
+
+Este kit te ayuda a probar, con avisos de fallas que ya se resolvieron, si basta con una regla simple que busca palabras o si vale la pena usar una IA, antes de cambiar cualquier sistema. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[El caso en que discreparon](kit/index.html)**: muestra un fragmento de un aviso real, te deja elegir la causa y luego explica por qué se equivocó la regla.
+- **[Puntuación que se actualiza en la página](kit/index.html)**: vuelve a contar los aciertos de cada columna cuando editas la hoja de cálculo de los 22 avisos y señala los casos en que las respuestas difieren.
+- **[Hoja de cálculo con las 22 decisiones](kit/resultados.csv)**: incluye la causa correcta de cada aviso y las respuestas de la regla inicial, de las tres rondas de la IA y de la regla ajustada.
+- **[Pedido listo para copiar en tu IA](README.es.md)**: guía a tu IA paso a paso para volver a contar los aciertos y repetir la prueba con unos 20 avisos tuyos.
+- **[Regla simple en dos versiones](kit/regra.py)**: busca palabras en el aviso y devuelve la causa. Incluye el código en Python de la versión inicial y de la que se ajustó después del error.
+
+**Qué más incluye**
+
+- **[Instrucción que recibió la IA en la prueba](kit/pedido.txt)**: muestra el texto con el que se pidió a la IA que clasificara los avisos, con las ocho causas posibles y la pista que le dio ventaja.
+- **[Informe de las cuatro pruebas del día (en portugués)](EXPERIMENTOS.md)**: explica el resultado y el límite de cada prueba y te dice qué medir antes de cambiar un servicio.
+- **[Hoja de cálculo de las otras tres pruebas](kit/pilotos.csv)**: reúne en 17 filas la respuesta esperada y las respuestas de la IA sin imagen y con imagen.
+- **[Manual para construir la página desde cero](PLAYBOOK.es.md)**: te enseña a rehacer la página del caso con el código completo, un pedido para la IA y una prueba para comprobar que funciona.
+
 ---
 
 ## Instalación técnica

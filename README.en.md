@@ -39,6 +39,25 @@ Wait for me to say yes before creating any files.
 - We ran the AI through Codex with medium reasoning effort and no tools. We did not measure cost, time, savings, or productivity.
 - We made no changes to production systems. The original alerts are internal and remain unpublished.
 
+## What’s in the kit
+
+This kit helps you use failure alerts whose causes you already know to test whether a simple rule that looks for familiar words is enough or whether AI is worth using before you change anything in your system. Here’s what you get:
+
+**The main pieces**
+
+- **[The case where the two disagreed](kit/index.html)**: shows you part of a real alert, lets you pick a cause, and then explains why the rule got it wrong.
+- **[A scoreboard that updates on the page](kit/index.html)**: recounts the correct answers in each column when you edit the spreadsheet of 22 alerts and flags disagreements.
+- **[The spreadsheet with all 22 decisions](kit/resultados.csv)**: lists the correct cause for each alert and the answers from the initial rule, all three AI runs, and the revised rule.
+- **[A ready-to-use prompt for your AI](README.en.md)**: guides your AI through recounting the correct answers and repeating the test with about 20 of your own alerts, step by step.
+- **[Two versions of the simple rule](kit/regra.py)**: looks for familiar words in the alert and returns a cause. The Python code includes the initial version and the version revised after the error.
+
+**What else is included**
+
+- **[The prompt we gave the AI in the test](kit/pedido.txt)**: shows the exact wording we used to ask the AI to classify the alerts, including all eight possible causes and the hint that gave the AI an advantage.
+- **[The report on all four tests from that day (in Portuguese)](EXPERIMENTOS.md)**: explains the results and limitations of each test and tells you what to measure before changing a service.
+- **[The spreadsheet for the other three tests](kit/pilotos.csv)**: records the expected answers and the AI's answers both with and without an image, across 17 rows.
+- **[A guide to building the page from scratch](PLAYBOOK.en.md)**: shows you how to recreate the case page, with the complete code, a prompt for your AI, and a test to check that the page works.
+
 ---
 
 ## Technical installation

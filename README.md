@@ -39,6 +39,25 @@ Espere o meu sim antes de criar arquivos.
 - A IA rodou pelo Codex, com esforço médio e sem ferramentas. Não medimos custo, tempo, economia nem produtividade.
 - Nenhum sistema em produção foi modificado. Os avisos originais são internos e não foram publicados.
 
+## O que vem no kit
+
+Este kit serve para você testar, com avisos de falha já resolvidos, se uma regra simples por palavras basta ou se vale usar uma IA, antes de mudar qualquer sistema. Para isso, você recebe:
+
+**As peças principais**
+
+- **[O caso que dividiu os dois](kit/index.html)**: mostra o trecho de um aviso real, deixa você escolher a causa e depois explica por que a regra errou.
+- **[Placar que se refaz na página](kit/index.html)**: reconta os acertos de cada coluna quando você edita a planilha dos 22 avisos e aponta as divergências.
+- **[Planilha com as 22 decisões](kit/resultados.csv)**: traz a causa certa de cada aviso e as respostas da regra inicial, das três rodadas da IA e da regra ajustada.
+- **[Pedido pronto para a sua IA](README.md)**: orienta a sua IA a recontar os acertos e a repetir o teste com uns 20 avisos seus, passo a passo.
+- **[Regra simples, em duas versões](kit/regra.py)**: procura palavras no aviso e devolve a causa; traz a versão inicial e a ajustada depois do erro. É código em Python.
+
+**O que vem junto**
+
+- **[Instrução enviada à IA no teste](kit/pedido.txt)**: mostra o texto usado para pedir a classificação, com as oito causas possíveis e a dica que favoreceu a IA.
+- **[Relatório dos quatro testes do dia](EXPERIMENTOS.md)**: explica o resultado e o limite de cada teste e diz o que medir antes de mudar um serviço.
+- **[Planilha dos outros três testes](kit/pilotos.csv)**: guarda a resposta esperada e as respostas da IA, sem e com imagem, em 17 linhas.
+- **[Manual para construir do zero](PLAYBOOK.md)**: ensina a refazer a página do caso, com o código completo, um pedido para a IA e um teste de conferência.
+
 ---
 
 ## Instalação técnica
